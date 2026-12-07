@@ -16,23 +16,27 @@
 <p>標準は高速より小さい刻みで変化します。まず標準を推奨します。100、200、300 ms の任意の平滑化遅延は短い変化を抑えますが、応答も遅くなります。</p>
 <p>新規設定では中間の曲線、レーザー上限 7、暗部のディテールのガンマが使われます。EBL を切って再びオンにしても、保存済みの選択は引き継がれます。</p>
 <h2 id="section-4">ダイナミック輝度とコントラスト</h2>
-<p>この画質制御はカスタム EBL にあります。基準値を 50 として、SDR と HDR10 の輝度は 47 または 50、Dolby Vision では 50 を維持し、HDR10+ では 55 まで上がります。どの形式でも、非常に暗い場面ではコントラストが 75 まで上がり、明るい場面では 50 に戻ります。強いハイライトがあると細部を残すために強調を弱めます。</p>
-<p>オン／オフを指定していない場合、画質の輝度とコントラストが 50/50 で、画質エディターが許可されているときに EBL がこの調整を自動で有効にします。明示的な選択は保存されます。カスタム画質でこれらの値を変えると、この調整だけが停止し、EBL は動作を続けます。メニューでオンにしたときの基準は 50 です。オフにすると手動値が戻ります。白の色味が変わったり、一部の HDR10+ シーンが暗くなりすぎたりすることがあります。</p>
+<p>この画質制御はカスタム EBL にあります。基準値を 50 として、SDR と HDR10 の輝度は 47 または 50、Dolby Vision では 50 を維持し、HDR10+ では 55 まで上がります。</p>
+<p>どの形式でも、非常に暗い場面ではコントラストが 75 まで上がり、明るい場面では 50 に戻ります。強いハイライトがあると細部を残すために強調を弱めます。</p>
+<p>オン／オフを指定していない場合、画質の輝度とコントラストが 50/50 で、画質エディターが許可されているときに EBL がこの調整を自動で有効にします。明示的な選択は保存されます。</p>
+<p>カスタム画質でこれらの値を変えると、この調整だけが停止し、EBL は動作を続けます。メニューでオンにしたときの基準は 50 です。オフにすると手動値が戻ります。白の色味が変わったり、一部の HDR10+ シーンが暗くなりすぎたりすることがあります。</p>
 <p>強いハイライトが消えて画面が 750 ms にわたり非常に暗いままなら、同じショット内でコントラストを 1 段階ずつ場面の曲線に戻せます。それより早く光が戻ると復帰を取り消します。</p>
 <h2 id="section-5">HDR10+ に関する私のおすすめ</h2>
-<p>S7 Ultra Max で比較したところ、『1917』の階段の場面など、HDR10+ の暗いシーンではカスタム EBL で期待した結果が得られませんでした。HDR10+ の視聴で黒の深さを重視するなら、純正 EBL と「完全な黒（FFTB）」の併用をおすすめします。形式を選べる場合、私は S7 では Dolby Vision を選びます。</p>
-<h2 id="section-6">ハイライトの明るさを保つ</h2>
-<p>カスタム EBL のこの機能は初期状態でオフです。暗い場面の明るい窓などが解析範囲の 5% 以上を占め、350 ms 続くと、レーザー出力の低下を抑えます。背景がやや明るく見えることがあります。設定上限と FFTB は引き続き適用されます。</p>
-<h2 id="section-7">ダイナミックガンマ</h2>
-<p>信号形式にかかわらず、暗部のディテール（1.8～2.2）、バランス（2.0～2.4）、コントラスト強調（2.0～2.5）の3種類を選べます。ガンマのみ無効にすることもできます。手動変更はガンマ自動化だけを止め、EBLは停止しません。</p>
-<p>ガンマ調整が一時停止しても、選択したプロファイルは保持されます。メニューに一時停止が表示されたら、ガンマのプロファイルを選び直すと再開できます。</p>
-<p>コントラスト強調は2.3を基準とし、特に2.0へ下げる際には大きく直近の明るさの変化を必要とします。明部と暗部の細部が失われる場合があり、画質改善を保証するものではありません。</p>
-<p>3モードとも現在の明るさの変化に追従し、場面が安定してから遅れて補正しません。完全な黒から実際に映像が戻る際には、映像の復帰を遅らせずにガンマを調整できます。</p>
-<p>EBLと同じ明るさ分析を使い、関連オプションが有効な場合は字幕マスクと認識済み黒帯の除外を反映します。</p>
-<h2 id="section-8">字幕と黒帯</h2>
+<p>S7 Ultra Max で比較したところ、『1917』の階段の場面など、HDR10+ の暗いシーンではカスタム EBL で期待した結果が得られませんでした。</p>
+<p>HDR10+ の視聴で黒の深さを重視するなら、純正 EBL と「完全な黒（FFTB）」の併用をおすすめします。形式を選べる場合、私は S7 では Dolby Vision を選びます。</p>
+<h2 id="section-6">カスタム EBL の設定</h2>
+<p>パネルは映像調整、レーザーの範囲、明るさの変化、ガンマ、黒帯と字幕に分かれています。レーザーの最低値は 1 または 2 です。明るさの急変を抑える設定は既定でオンで、中程度から明るいシーン間の変化を段階的にします。</p>
+<h2 id="section-7">色補正とハイライトのディテール</h2>
+<p>暗いシーンでは彩度を最大 15 ポイント、明るさ優先のガンマでは明るいシーンでも最大 5 ポイント上げます。ハイライト保護は既定でオフです。</p>
+<p>特に明るい部分があればコントラストを 50 から 49 または 48 に下げます。カスタム EBL 使用中はどのガンマでも使えます。暗いシーンではダイナミックコントラストに切り替わります。</p>
+<h2 id="section-8">ダイナミックガンマとカスタムカーブ</h2>
+<p>スイッチを切っても選択したモードが残ります。ガンマ選択はコントラスト、明るいシーン、カスタムカーブに分かれます。明るいシーン向けのカーブは 2.0、2.1、2.2 から 1.8 まで下がります。</p>
+<p>ダイナミック輝度とコントラストが有効な場合、映像の明るさは 49 が上限です。ハイライト保護が作動しない場合、コントラストは 50 に戻ります。ガンマとコントラストはシーンの変化が安定してから調整します。</p>
+<p>カスタムカーブを選ぶと適用されます。編集では 3 点を設定し、ガンマ値の幅は最大 0.6、中間点は 30% から 70% です。既定値は 1.8 から 2.2 で、50% が 2.0 です。</p>
+<h2 id="section-9">字幕と黒帯</h2>
 <p>最大 5 つの字幕領域を分析から除外し、画面位置メモリーと関連付けられます。黒帯検出は初期状態で有効です。継続する帯を認識すると除外し、内容が現れれば再び含めます。映像連動アイリスも同じ参照を使います。完全な黒は常に全画面を調べます。</p>
 <p>黒帯検出には一度の走査で作る 64 × 36 の格子を使います。帯が確認されると、EBL の 128 × 72 の格子と映像絞りの分析から外します。検出器は端を見続け、そこへ映像が戻ったと確認した同じフレームで、その領域を分析に戻します。</p>
 <p>分析はローカルで行い、画像や動画を保存しません。</p>
-<h2 id="section-9">EBL の初期化</h2>
-<p>メニュー末尾の初期値復元には確認があります。オン・オフ状態、字幕領域、保存済みプロファイル、RGB 校正は維持します。保存済みプロファイルは上書きしないため、初期値を記憶させたい場合は再保存してください。</p></div><div class="page-neighbors"><a href="root.html"><small>前へ</small><span>Root の追加機能</span></a><a href="preto-absoluto.html"><small>次へ</small><span>完全な黒 (FFTB)</span></a></div></article><aside class="toc" aria-label="このページ"><p>このページ</p><a href="#section-1">カスタムEBLの開始と停止</a><a href="#section-2">明るさの範囲</a><a href="#section-3">変化とガンマ</a><a href="#section-4">ダイナミック輝度とコントラスト</a><a href="#section-5">HDR10+ に関する私のおすすめ</a><a href="#section-6">ハイライトの明るさを保つ</a><a href="#section-7">ダイナミックガンマ</a><a href="#section-8">字幕と黒帯</a><a href="#section-9">EBL の初期化</a><div class="toc-note">ローカル閲覧<br><span>このサイトは画像や動画を分析しません。</span></div></aside></div><footer class="site-footer" role="contentinfo"><div class="footer-main"><div><a class="footer-brand" href="index.html">S7 Command Center</a><p>個人開発 · <strong>@DBN09</strong></p></div><nav aria-label="独立したマニュアル"><a href="index.html">ドキュメント</a><a href="versao.html">バージョンとダウンロード</a><a href="apoio.html">プロジェクトを支援</a><a href="limites.html">調査について</a></nav></div><div class="footer-meta"><span>独立したマニュアル · 日本語</span><span>基準バージョン: 0.8.165-beta</span></div></footer></main>
+<h2 id="section-10">EBL の初期化</h2>
+<p>メニュー末尾の初期値復元には確認があります。オン・オフ状態、字幕領域、保存済みプロファイル、RGB 校正は維持します。保存済みプロファイルは上書きしないため、初期値を記憶させたい場合は再保存してください。</p></div><div class="page-neighbors"><a href="root.html"><small>前へ</small><span>Root の追加機能</span></a><a href="preto-absoluto.html"><small>次へ</small><span>完全な黒 (FFTB)</span></a></div></article><aside class="toc" aria-label="このページ"><p>このページ</p><a href="#section-1">カスタムEBLの開始と停止</a><a href="#section-2">明るさの範囲</a><a href="#section-3">変化とガンマ</a><a href="#section-4">ダイナミック輝度とコントラスト</a><a href="#section-5">HDR10+ に関する私のおすすめ</a><a href="#section-6">カスタム EBL の設定</a><a href="#section-7">色補正とハイライトのディテール</a><a href="#section-8">ダイナミックガンマとカスタムカーブ</a><a href="#section-9">字幕と黒帯</a><a href="#section-10">EBL の初期化</a><div class="toc-note">ローカル閲覧<br><span>このサイトは画像や動画を分析しません。</span></div></aside></div><footer class="site-footer" role="contentinfo"><div class="footer-main"><div><a class="footer-brand" href="index.html">S7 Command Center</a><p>個人開発 · <strong>@DBN09</strong></p></div><nav aria-label="独立したマニュアル"><a href="index.html">ドキュメント</a><a href="versao.html">バージョンとダウンロード</a><a href="apoio.html">プロジェクトを支援</a><a href="limites.html">調査について</a></nav></div><div class="footer-meta"><span>独立したマニュアル · 日本語</span><span>基準バージョン: 0.9.0-beta</span></div></footer></main>
 <dialog class="search-dialog" aria-labelledby="search-title"><div class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" id="search-title" for="search-input">ドキュメントを検索</label><input id="search-input" type="search" autocomplete="off" placeholder="機能・設定・質問を検索"><button class="icon-button close-search" aria-label="Esc で閉じる"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div><div class="search-meta" role="status" aria-live="polite">入力して日本語ページを検索します。</div><div class="search-results"></div><div class="search-footer">ローカル検索・クエリの送信なし <kbd>Esc で閉じる</kbd></div></dialog></body></html>

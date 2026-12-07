@@ -35,6 +35,11 @@
 .language-entry{max-width:640px;margin:8vh auto;padding:24px}.language-entry ul{list-style:none;padding:0}.language-entry a{display:block;padding:10px}
 .nav-group a span,.hero h1,.page-neighbors span{overflow-wrap:anywhere}
 html:lang(zh) .article-body,html:lang(ja) .article-body{line-height:1.95}
+.article-body .release-changes{padding-inline-start:1.35em;margin:0 0 26px;color:var(--muted)}
+.article-body .release-changes li+li{margin-top:10px}
+.article-body h3[id]{margin:26px 0 10px;scroll-margin-top:100px}
+.release-archive{margin:0 0 12px;padding:0 18px;border:1px solid var(--border);border-radius:8px}
+.release-archive summary{padding:12px 0;cursor:pointer;font-weight:600;color:var(--text)}
 @media(max-width:390px){.language{display:block}.search-trigger span{display:none}.search-trigger{width:auto}.language>div{width:200px}}
 
 /* Shared footer follows the full article/TOC layout, including on narrow screens. */

@@ -17,22 +17,23 @@
 <p>新配置使用中等曲线、7 级激光上限和暗部细节伽马。关闭再开启 EBL 会保留已保存的选择。</p>
 <h2 id="section-4">动态亮度和对比度</h2>
 <p>在自定义 EBL 中可以找到这两个画面调节项。以 50 为基准，SDR 和 HDR10 的亮度取 47 或 50，Dolby Vision 保持 50，HDR10+ 可升至 55。在这些格式中，极暗场景的对比度可达 75，明亮场景回到 50。强高光可减弱对比度增强以保留细节。</p>
-<p>尚未明确选择时，只有画面亮度和对比度均为 50/50 且画面编辑器已获授权，EBL 才会自动开启这项功能。手动开关选择会保存。在自定义画面中更改这两个值仅会关闭该调节，EBL 仍保持开启。从菜单手动启用后，曲线以 50 为基准。关闭后恢复手动值。此功能可能使白色偏色，在 HDR10+ 中部分场景可能过暗。</p>
+<p>尚未明确选择时，只有画面亮度和对比度均为 50/50 且画面编辑器已获授权，EBL 才会自动开启这项功能。手动开关选择会保存。</p>
+<p>在自定义画面中更改这两个值仅会关闭该调节，EBL 仍保持开启。从菜单手动启用后，曲线以 50 为基准。关闭后恢复手动值。此功能可能使白色偏色，在 HDR10+ 中部分场景可能过暗。</p>
 <p>如果强光消失且场景保持很暗达 750 ms，对比度可以在同一个镜头内逐级回到场景曲线。如果高光提前出现，则取消恢复。</p>
 <h2 id="section-5">我对 HDR10+ 的建议</h2>
-<p>在 S7 Ultra Max 上做对比时，自定义 EBL 在 HDR10+ 暗场中的表现没有达到我的预期，例如《1917》的楼梯片段。如果你在观看 HDR10+ 内容时想要更深的黑位，我建议使用原生 EBL，并开启全黑功能（FFTB）。如果可以选择格式，我在 S7 上更偏向 Dolby Vision。</p>
-<h2 id="section-6">保留高光亮度</h2>
-<p>此自定义 EBL 选项默认关闭。如果很亮的区域（如暗场中的阳光窗户）占分析区域至少 5% 且持续 350 ms，EBL 可减小激光功率的下降幅度。这样可能保留高光亮度，并使背景稍亮。设定上限和 FFTB 仍然生效。</p>
-<h2 id="section-7">动态伽马</h2>
-<p>任何信号格式均可选择三个模式：暗部细节（1.8–2.2）、均衡（2.0–2.4）和强化对比度（2.0–2.5）。伽马可单独关闭；手动调节仅停止伽马自动化，不关闭EBL。</p>
-<p>伽马调节暂停时，所选方案会保留。如果菜单提示暂停，请重新选择伽马方案以恢复调节。</p>
-<p>强化对比度以2.3为基准，要求更大且近期发生的亮度变化，尤其是降至2.0。它可能损失亮部和暗部细节，并不保证改善画质。</p>
-<p>三个模式仅跟随当前亮度变化，不在场景稳定后补做延迟调整。绝对黑实际恢复画面时，可根据返回的内容调整伽马，不延迟图像恢复。</p>
-<p>伽马采用与EBL相同的亮度分析，相关选项启用时会考虑字幕遮罩和已识别黑边的排除区域。</p>
-<h2 id="section-8">字幕与黑边</h2>
+<p>在 S7 Ultra Max 上做对比时，自定义 EBL 在 HDR10+ 暗场中的表现没有达到我的预期，例如《1917》的楼梯片段。</p>
+<p>如果你在观看 HDR10+ 内容时想要更深的黑位，我建议使用原生 EBL，并开启全黑功能（FFTB）。如果可以选择格式，我在 S7 上更偏向 Dolby Vision。</p>
+<h2 id="section-6">自定义 EBL 控件</h2>
+<p>面板将画面调整、激光限制、过渡、伽马、黑边和字幕分组。激光最低亮度可选 1 或 2。亮度跳变平滑默认开启，可分段处理中等亮度到明亮场景之间的变化。</p>
+<h2 id="section-7">色彩补偿与高光细节</h2>
+<p>补偿在暗场可逐步提高最多 15 点饱和度，并可结合亮场伽马在亮场增加最多 5 点。高光保护默认关闭，遇到格外明亮的区域时可将对比度从 50 降到 49 或 48。自定义 EBL 开启时，它可搭配任意伽马设置。进入暗场后可由动态对比度接管。</p>
+<h2 id="section-8">动态伽马与自定义曲线</h2>
+<p>开关会保留当前选择，列表分为对比度、亮场和自定义曲线。亮场曲线从 2.0、2.1 或 2.2 降至 1.8。开启动态亮度和对比度时，这些场景的画面亮度上限为 49，对比度在高光保护未介入时回到 50。伽马和对比度等待变化稳定后再调整。</p>
+<p>选择自定义曲线即可应用，也可打开编辑器。曲线有三个点，最大跨度为 0.6，中点位置为 30% 至 70%。默认曲线为 1.8 至 2.2，50% 处为 2.0。</p>
+<h2 id="section-9">字幕与黑边</h2>
 <p>最多可设置五个字幕排除区域，并关联到画面位置记忆。黑边识别默认开启：确认持续黑边后将其排除；该区域重新出现内容时恢复统计。基于画面的动态光圈也使用这些参考。绝对黑始终检查完整画面。</p>
 <p>黑边检测使用一次遍历生成的 64 × 36 网格。确认固定黑边后，EBL 会在 128 × 72 网格中排除这些区域，画面光圈也会在自己的分析中排除黑边。检测器仍会观察边缘，识别出画面内容重新填充边缘后，会在同一帧中将其纳入分析。</p>
 <p>分析在本地进行，不保存图片或视频。</p>
-<h2 id="section-9">恢复 EBL 默认值</h2>
-<p>菜单末尾的恢复选项需要确认。它保留当前开关状态、字幕区域、已存配置和 RGB 校准，不会覆盖已保存的配置。如需把默认参数写入配置，请重新保存该配置。</p></div><div class="page-neighbors"><a href="root.html"><small>上一页</small><span>Root 增强功能</span></a><a href="preto-absoluto.html"><small>下一页</small><span>绝对黑 (FFTB)</span></a></div></article><aside class="toc" aria-label="本页目录"><p>本页目录</p><a href="#section-1">开启和关闭自定义EBL</a><a href="#section-2">亮度范围</a><a href="#section-3">过渡与伽马</a><a href="#section-4">动态亮度和对比度</a><a href="#section-5">我对 HDR10+ 的建议</a><a href="#section-6">保留高光亮度</a><a href="#section-7">动态伽马</a><a href="#section-8">字幕与黑边</a><a href="#section-9">恢复 EBL 默认值</a><div class="toc-note">本地阅读<br><span>网站不分析图片或视频。</span></div></aside></div><footer class="site-footer" role="contentinfo"><div class="footer-main"><div><a class="footer-brand" href="index.html">S7 Command Center</a><p>独立开发 · <strong>@DBN09</strong></p></div><nav aria-label="独立使用手册"><a href="index.html">文档</a><a href="versao.html">版本与下载</a><a href="apoio.html">支持项目</a><a href="limites.html">研究说明</a></nav></div><div class="footer-meta"><span>独立使用手册 · 简体中文</span><span>参考版本: 0.8.165-beta</span></div></footer></main>
+<h2 id="section-10">恢复 EBL 默认值</h2>
+<p>菜单末尾的恢复选项需要确认。它保留当前开关状态、字幕区域、已存配置和 RGB 校准，不会覆盖已保存的配置。如需把默认参数写入配置，请重新保存该配置。</p></div><div class="page-neighbors"><a href="root.html"><small>上一页</small><span>Root 增强功能</span></a><a href="preto-absoluto.html"><small>下一页</small><span>绝对黑 (FFTB)</span></a></div></article><aside class="toc" aria-label="本页目录"><p>本页目录</p><a href="#section-1">开启和关闭自定义EBL</a><a href="#section-2">亮度范围</a><a href="#section-3">过渡与伽马</a><a href="#section-4">动态亮度和对比度</a><a href="#section-5">我对 HDR10+ 的建议</a><a href="#section-6">自定义 EBL 控件</a><a href="#section-7">色彩补偿与高光细节</a><a href="#section-8">动态伽马与自定义曲线</a><a href="#section-9">字幕与黑边</a><a href="#section-10">恢复 EBL 默认值</a><div class="toc-note">本地阅读<br><span>网站不分析图片或视频。</span></div></aside></div><footer class="site-footer" role="contentinfo"><div class="footer-main"><div><a class="footer-brand" href="index.html">S7 Command Center</a><p>独立开发 · <strong>@DBN09</strong></p></div><nav aria-label="独立使用手册"><a href="index.html">文档</a><a href="versao.html">版本与下载</a><a href="apoio.html">支持项目</a><a href="limites.html">研究说明</a></nav></div><div class="footer-meta"><span>独立使用手册 · 简体中文</span><span>参考版本: 0.9.0-beta</span></div></footer></main>
 <dialog class="search-dialog" aria-labelledby="search-title"><div class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" id="search-title" for="search-input">搜索文档</label><input id="search-input" type="search" autocomplete="off" placeholder="搜索功能、设置或问题"><button class="icon-button close-search" aria-label="Esc 关闭"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div><div class="search-meta" role="status" aria-live="polite">输入以搜索简体中文页面。</div><div class="search-results"></div><div class="search-footer">本地搜索，不发送查询 <kbd>Esc 关闭</kbd></div></dialog></body></html>
