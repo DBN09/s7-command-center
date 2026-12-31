@@ -5,35 +5,32 @@
 <header class="topbar"><div class="top-left"><button class="icon-button mobile-menu" aria-label="打开导航" aria-expanded="false" aria-controls="navigation"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button><span class="device">Dangbei S7 Ultra Max</span></div><button class="search-trigger" aria-label="搜索文档"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><span>搜索文档</span><kbd>Ctrl K</kbd></button><div class="top-actions"><details class="language"><summary>ZH <span>⌄</span></summary><div><a href="../pt-BR/ebl.html" data-language="pt-BR" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../en/ebl.html" data-language="en" lang="en" hreflang="en">English</a><a href="../zh/ebl.html" data-language="zh" lang="zh" hreflang="zh" aria-current="true">简体中文</a><a href="../es/ebl.html" data-language="es" lang="es" hreflang="es">Español</a><a href="../ru/ebl.html" data-language="ru" lang="ru" hreflang="ru">Русский</a><a href="../fr/ebl.html" data-language="fr" lang="fr" hreflang="fr">Français</a><a href="../pl/ebl.html" data-language="pl" lang="pl" hreflang="pl">Polski</a><a href="../ja/ebl.html" data-language="ja" lang="ja" hreflang="ja">日本語</a><a href="../de/ebl.html" data-language="de" lang="de" hreflang="de">Deutsch</a></div></details><button class="icon-button theme-toggle" aria-label="切换明暗主题"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button></div></header>
 <main id="conteudo" class="main"><div class="page-layout"><article><div class="breadcrumb">文档 <span>/</span> 画面与投影</div><section class="hero"><div class="chips"><span class="chip">使用指南</span></div><h1>自定义 EBL</h1><p class="lead">Command Center 通过 S7 内部接口获取画面，并使用独立于原生 EBL 逻辑开发的分析算法。</p></section><div class="article-body"><p>自定义 EBL 分析画面亮度，在设定范围内调节激光功率。动态光圈是独立功能，不必同时开启。</p>
 <p>Command Center 通过 S7 内部接口获取画面，并使用独立于原生 EBL 逻辑开发的分析算法。EBL、绝对黑和画面驱动光圈可以共用同一批画面，但分别根据各自的判定条件调节激光功率、关闭光源或移动光圈。</p>
+<p>在出厂设置下，光圈为 F6 且关闭原厂 EBL 时，亮度控制不可用，投影机的亮度固定在 5 级，风扇通常较安静。测试中，开启原厂 EBL 后，即便在 F6，亮度也经常达到 10 级。自定义 EBL 根据场景调节激光功率。将亮度上限设为 7 时，明亮场景中就可能听到更明显的风扇声；上限为 9 且偏好高亮度时，噪声可能更加明显。将最大亮度设为 5，可在保留动态调节的同时维持关闭原厂 EBL 时的 F6 出厂亮度上限。</p>
+<p>自定义 EBL 可在部分场景中进一步降低亮度以改善对比度。图像分析会增加处理器负载。即使插座处测得的功耗变化很小，处理器也可能需要更多散热，从而增加风扇噪声。实测对比中，自定义 EBL 在所有受测设置下的插座功耗均低于原厂 EBL，而在极暗场景中，两者的功耗几乎相同。</p>
 <h2 id="section-1">开启和关闭自定义EBL</h2>
 <p>开始新会话时，应用会关闭原生 EBL 和自动亮度。手动亮度设为 5。如果选择的上限低于 5，则使用该上限。关闭自定义 EBL 时通常会回到该亮度，原生 EBL 保持关闭。运行期间重新应用设置会保留当前会话。</p>
 <p>原始菜单可能仍显示之前的EBL状态。请查看Command Center；旧指示本身并不表示两个控制器同时工作。</p>
 <p>通过菜单或快捷方式选择手动亮度会关闭原生 EBL 和自定义 EBL。若已开启绝对黑 (FFTB)，它仍会保持开启。</p>
 <h2 id="section-2">亮度范围</h2>
 <p>最低亮度可选 1 或 2，最高亮度为投影机 10 级标尺中的 3 至 9。最高值是上限，不代表始终保持该亮度。</p>
-<p>非常低、低、中、高、非常高这五种亮度偏好，决定算法多容易使用高亮度。选择非常高需要确认：根据内容，温度可能升高，尤其是 F6。此时最高可设为 8；离开此偏好后可再次设置到 9。</p>
+<p>非常低、低、中、高、非常高这五种亮度偏好，决定算法多容易使用高亮度。选择非常高需要确认：根据内容，温度可能升高，尤其是 F6。</p>
 <h2 id="section-3">过渡与伽马</h2>
 <p>正常使用较小步进，快速使用较大步进；建议先用正常。可选 100、200 或 300 毫秒平滑延迟，避免响应极短波动，但也会延缓反应。</p>
 <p>新配置使用中等曲线、7 级激光上限和暗部细节伽马。关闭再开启 EBL 会保留已保存的选择。</p>
 <h2 id="section-4">动态亮度和对比度</h2>
 <p>在自定义 EBL 中可以找到这两个画面调节项。以 50 为基准，SDR 和 HDR10 的亮度取 47 或 50，Dolby Vision 保持 50，HDR10+ 可升至 55。在这些格式中，极暗场景的对比度可达 75，明亮场景回到 50。强高光可减弱对比度增强以保留细节。</p>
-<p>尚未明确选择时，只有画面亮度和对比度均为 50/50 且画面编辑器已获授权，EBL 才会自动开启这项功能。手动开关选择会保存。</p>
-<p>在自定义画面中更改这两个值仅会关闭该调节，EBL 仍保持开启。从菜单手动启用后，曲线以 50 为基准。关闭后恢复手动值。此功能可能使白色偏色，在 HDR10+ 中部分场景可能过暗。</p>
+<p>尚未明确选择时，只有画面亮度和对比度均为 50/50 且画面编辑器已获授权，EBL 才会自动开启这项功能。手动开关选择会保存。在自定义画面中更改这两个值仅会关闭该调节，EBL 仍保持开启。从菜单手动启用后，曲线以 50 为基准。关闭后恢复手动值。此功能可能使白色偏色，在 HDR10+ 中部分场景可能过暗。</p>
 <p>如果强光消失且场景保持很暗达 750 ms，对比度可以在同一个镜头内逐级回到场景曲线。如果高光提前出现，则取消恢复。</p>
 <h2 id="section-5">我对 HDR10+ 的建议</h2>
-<p>在 S7 Ultra Max 上做对比时，自定义 EBL 在 HDR10+ 暗场中的表现没有达到我的预期，例如《1917》的楼梯片段。</p>
-<p>如果你在观看 HDR10+ 内容时想要更深的黑位，我建议使用原生 EBL，并开启全黑功能（FFTB）。如果可以选择格式，我在 S7 上更偏向 Dolby Vision。</p>
-<h2 id="section-6">自定义 EBL 控件</h2>
-<p>面板将画面调整、激光限制、过渡、伽马、黑边和字幕分组。激光最低亮度可选 1 或 2。亮度跳变平滑默认开启，可分段处理中等亮度到明亮场景之间的变化。</p>
-<h2 id="section-7">色彩补偿与高光细节</h2>
-<p>补偿在暗场可逐步提高最多 15 点饱和度，并可结合亮场伽马在亮场增加最多 5 点。高光保护默认关闭，遇到格外明亮的区域时可将对比度从 50 降到 49 或 48。自定义 EBL 开启时，它可搭配任意伽马设置。进入暗场后可由动态对比度接管。</p>
-<h2 id="section-8">动态伽马与自定义曲线</h2>
-<p>开关会保留当前选择，列表分为对比度、亮场和自定义曲线。亮场曲线从 2.0、2.1 或 2.2 降至 1.8。开启动态亮度和对比度时，这些场景的画面亮度上限为 49，对比度在高光保护未介入时回到 50。伽马和对比度等待变化稳定后再调整。</p>
-<p>选择自定义曲线即可应用，也可打开编辑器。曲线有三个点，最大跨度为 0.6，中点位置为 30% 至 70%。默认曲线为 1.8 至 2.2，50% 处为 2.0。</p>
-<h2 id="section-9">字幕与黑边</h2>
+<p>在 S7 Ultra Max 上做对比时，自定义 EBL 在 HDR10+ 暗场中的表现没有达到我的预期，例如《1917》的楼梯片段。如果你在观看 HDR10+ 内容时想要更深的黑位，我建议使用原生 EBL，并开启全黑功能（FFTB）。如果可以选择格式，我在 S7 上更偏向 Dolby Vision。</p>
+<h2 id="section-6">动态伽马</h2>
+<p>伽马菜单提供对比度和亮度模式以及自定义曲线，可为暗、中、亮场景设置曲线点。启用 root 且投影机支持时，平滑过渡可使用 0.02 的步进。</p>
+<h2 id="section-7">字幕与黑边</h2>
 <p>最多可设置五个字幕排除区域，并关联到画面位置记忆。黑边识别默认开启：确认持续黑边后将其排除；该区域重新出现内容时恢复统计。基于画面的动态光圈也使用这些参考。绝对黑始终检查完整画面。</p>
 <p>黑边检测使用一次遍历生成的 64 × 36 网格。确认固定黑边后，EBL 会在 128 × 72 网格中排除这些区域，画面光圈也会在自己的分析中排除黑边。检测器仍会观察边缘，识别出画面内容重新填充边缘后，会在同一帧中将其纳入分析。</p>
 <p>分析在本地进行，不保存图片或视频。</p>
-<h2 id="section-10">恢复 EBL 默认值</h2>
-<p>菜单末尾的恢复选项需要确认。它保留当前开关状态、字幕区域、已存配置和 RGB 校准，不会覆盖已保存的配置。如需把默认参数写入配置，请重新保存该配置。</p></div><div class="page-neighbors"><a href="root.html"><small>上一页</small><span>Root 增强功能</span></a><a href="preto-absoluto.html"><small>下一页</small><span>绝对黑 (FFTB)</span></a></div></article><aside class="toc" aria-label="本页目录"><p>本页目录</p><a href="#section-1">开启和关闭自定义EBL</a><a href="#section-2">亮度范围</a><a href="#section-3">过渡与伽马</a><a href="#section-4">动态亮度和对比度</a><a href="#section-5">我对 HDR10+ 的建议</a><a href="#section-6">自定义 EBL 控件</a><a href="#section-7">色彩补偿与高光细节</a><a href="#section-8">动态伽马与自定义曲线</a><a href="#section-9">字幕与黑边</a><a href="#section-10">恢复 EBL 默认值</a><div class="toc-note">本地阅读<br><span>网站不分析图片或视频。</span></div></aside></div><footer class="site-footer" role="contentinfo"><div class="footer-main"><div><a class="footer-brand" href="index.html">S7 Command Center</a><p>独立开发 · <strong>@DBN09</strong></p></div><nav aria-label="独立使用手册"><a href="index.html">文档</a><a href="versao.html">版本与下载</a><a href="apoio.html">支持项目</a><a href="limites.html">研究说明</a></nav></div><div class="footer-meta"><span>独立使用手册 · 简体中文</span><span>参考版本: 0.9.0-beta</span></div></footer></main>
+<h2 id="section-8">恢复 EBL 默认值</h2>
+<p>菜单末尾的恢复选项需要确认。它保留当前开关状态、字幕区域、已存配置和 RGB 校准，不会覆盖已保存的配置。如需把默认参数写入配置，请重新保存该配置。</p>
+<h2 id="section-9">故障排查与亮度过渡</h2>
+<p>平滑突变默认开启。画面突然切到暗场景时，激光先降低一半，再快速分步完成。关闭后一次降到目标值。故障排查包含平滑延迟和保留高光细节。高光细节默认关闭，将全局对比度从 50 降到 48 时可能带来可见波动。</p></div><div class="page-neighbors"><a href="root.html"><small>上一页</small><span>Root 增强功能</span></a><a href="preto-absoluto.html"><small>下一页</small><span>绝对黑 (FFTB)</span></a></div></article><aside class="toc" aria-label="本页目录"><p>本页目录</p><a href="#section-1">开启和关闭自定义EBL</a><a href="#section-2">亮度范围</a><a href="#section-3">过渡与伽马</a><a href="#section-4">动态亮度和对比度</a><a href="#section-5">我对 HDR10+ 的建议</a><a href="#section-6">动态伽马</a><a href="#section-7">字幕与黑边</a><a href="#section-8">恢复 EBL 默认值</a><a href="#section-9">故障排查与亮度过渡</a><div class="toc-note">本地阅读<br><span>网站不分析图片或视频。</span></div></aside></div><footer class="site-footer" role="contentinfo"><div class="footer-main"><div><a class="footer-brand" href="index.html">S7 Command Center</a><p>独立开发 · <strong>@DBN09</strong></p></div><nav aria-label="独立使用手册"><a href="index.html">文档</a><a href="versao.html">版本与下载</a><a href="apoio.html">支持项目</a><a href="limites.html">研究说明</a></nav></div><div class="footer-meta"><span>独立使用手册 · 简体中文</span><span>参考版本: 0.9.5</span></div></footer></main>
 <dialog class="search-dialog" aria-labelledby="search-title"><div class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" id="search-title" for="search-input">搜索文档</label><input id="search-input" type="search" autocomplete="off" placeholder="搜索功能、设置或问题"><button class="icon-button close-search" aria-label="Esc 关闭"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div><div class="search-meta" role="status" aria-live="polite">输入以搜索简体中文页面。</div><div class="search-results"></div><div class="search-footer">本地搜索，不发送查询 <kbd>Esc 关闭</kbd></div></dialog></body></html>
